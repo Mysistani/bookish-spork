@@ -1,17 +1,26 @@
-# Track the project notebooks, documentation, and datasets.
+# Ignore everything by default
 /*
+
+# Project files
 !/.gitignore
 !/README.md
-!/01_data_preprocessing.ipynb
-!/02_pca_svd.ipynb
-!/03_entropy_information_gain.ipynb
-!/04_decision_tree_from_scratch.ipynb
-!/05_model_comparison.ipynb
+
+# Project directories
+!/notebooks/
 !/data/
 
-# Exclude local environments and generated files.
-.venv/
-.idea/
+# Python
 __pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# PyCharm
+.idea/
+
+# Jupyter
 .ipynb_checkpoints/
+
+# Generated files
 /artifacts/
